@@ -10,7 +10,7 @@ The *blogs* plugin uses the [[|AWA_Tags]]] and [[|AWA_Comments]]] modules to all
 tags to a post and allow users to comment on the articles.
 
 ## Model
-[(http://ada-awa.googlecode.com/svn/wiki/awa_blogs_model.png])
+![](http://ada-awa.googlecode.com/svn/wiki/awa_blogs_model.png)
 
 ## Integration
 The <tt>Blog_Module</tt> manages the creation, update, removal of blog posts in an application.
@@ -178,12 +178,6 @@ the permission to edit the comment is different from other permissions.
 <td>AWA.Blogs.Models.Post_Status_Type</td>
 <td></td>
 <td>the post status.</td>
-</tr>
-<tr>
-<td></td>
-<td>Natural</td>
-<td></td>
-<td>the number of times the post was read.</td>
 </tr>
 <tr>
 <td></td>

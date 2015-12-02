@@ -8,7 +8,7 @@ is associated with the item to give the vote summary.  The vote can be associate
 any database entity and it is not necessary to change other entities in your data model.
 
 ## Model
-[(http://ada-awa.googlecode.com/svn/wiki/awa_votes_model.png])
+![](http://ada-awa.googlecode.com/svn/wiki/awa_votes_model.png)
 
 ## Integration
 The <tt>Vote_Module</tt> manages the votes on entities.  It provides operations that are
@@ -61,7 +61,7 @@ The example below defines the bean <tt>questionVote</tt> defined by the question
 The vote concerns entities for the <tt>awa_question</tt> entity table.
 The permission <tt>answer-create</tt> is used to verify that the vote is allowed.
 
-[(http://ada-awa.googlecode.com/svn/wiki/awa_votes_bean.png])
+![](http://ada-awa.googlecode.com/svn/wiki/awa_votes_bean.png)
 
 The managed bean defines three operations that can be called: <tt>vote_up</tt>,
 <tt>vote_down</tt> and <tt>vote</tt> to setup specific ratings.

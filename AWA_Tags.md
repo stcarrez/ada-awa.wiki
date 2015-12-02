@@ -9,11 +9,11 @@ A tag cloud is also provided by the <tt>awa:tagCloud</tt> component.
 
 ## Model
 The database model is generic and it uses the <tt>Entity_Type</tt> provided by
-[ADO](http://ada-ado.googlecode.com ) to associate a tag to entities stored in different
+ADO](http://ada-ado.googlecode.com ) to associate a tag to entities stored in different
 tables.  The <tt>Entity_Type</tt> identifies the database table and the stored identifier
 in <tt>for_entity_id</tt> defines the entity in that table.
 
-[(http://ada-awa.googlecode.com/svn/wiki/awa_tags_model.png])
+![](http://ada-awa.googlecode.com/svn/wiki/awa_tags_model.png)
 
 ## Integration
 The <tt>Tag_Module</tt> manages the tags associated with entities.  It provides operations

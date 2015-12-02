@@ -122,7 +122,7 @@ Path : constant String := Data.Get_Path;
 
 
 ## Model
-[(http://ada-awa.googlecode.com/svn/wiki/awa_storage_model.png])
+![](http://ada-awa.googlecode.com/svn/wiki/awa_storage_model.png)
 
 
 ----

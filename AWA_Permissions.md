@@ -24,7 +24,7 @@ This is done by using the `Check` procedure and the permission definition.  This
 acts as a barrier: it does not return anything but returns normally if the permission is
 granted.  If the permission is denied, it raises the `NO_PERMISSION` exception.
 
-Several `Check` operation exists.  Some require no argument and some others need a context
+Several `Check` operation exists.  Some require not argument and some others need a context
 such as some entity identifier to perform the check.
 
 ```
