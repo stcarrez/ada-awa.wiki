@@ -357,7 +357,7 @@ or when an ACL link exist betwen the user and the wiki space</td>
 
 
 ## Model
-[[|images/awa_wikis_model.png]]]
+![](images/awa_wikis_model.png)
 
 
 ----
