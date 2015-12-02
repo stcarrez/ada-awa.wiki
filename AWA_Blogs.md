@@ -152,43 +152,49 @@ the permission to edit the comment is different from other permissions.
 <tr>
 <td></td>
 <td>Identifier</td>
-<td></td>
+<td>id</td>
 <td>the post identifier.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>title</td>
 <td>the post title.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>uri</td>
 <td>the post uri.</td>
 </tr>
 <tr>
 <td></td>
 <td>Date</td>
-<td></td>
+<td>date</td>
 <td>the post publish date.</td>
 </tr>
 <tr>
 <td></td>
 <td>AWA.Blogs.Models.Post_Status_Type</td>
-<td></td>
+<td>status</td>
 <td>the post status.</td>
 </tr>
 <tr>
 <td></td>
-<td>String</td>
+<td>Natural</td>
+<td>read_count</td>
+<td>the number of times the post was read.</td>
+</tr>
+<tr>
 <td></td>
+<td>String</td>
+<td>username</td>
 <td>the user name.</td>
 </tr>
 <tr>
 <td></td>
 <td>Natural</td>
-<td></td>
+<td>comment_count</td>
 <td>the number of comments for this post.</td>
 </tr>
 </table>
@@ -205,43 +211,43 @@ the permission to edit the comment is different from other permissions.
 <tr>
 <td></td>
 <td>Identifier</td>
-<td></td>
+<td>id</td>
 <td>the post identifier.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>title</td>
 <td>the post title.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>uri</td>
 <td>the post uri.</td>
 </tr>
 <tr>
 <td></td>
 <td>Date</td>
-<td></td>
+<td>date</td>
 <td>the post publish date.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>username</td>
 <td>the user name.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>text</td>
 <td>the post text.</td>
 </tr>
 <tr>
 <td></td>
 <td>Natural</td>
-<td></td>
+<td>comment_count</td>
 <td>the number of comments for this post.</td>
 </tr>
 </table>
@@ -258,43 +264,43 @@ the permission to edit the comment is different from other permissions.
 <tr>
 <td></td>
 <td>Identifier</td>
-<td></td>
+<td>id</td>
 <td>the comment identifier.</td>
 </tr>
 <tr>
 <td></td>
 <td>Identifier</td>
-<td></td>
+<td>post_id</td>
 <td>the post identifier.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>title</td>
 <td>the post title.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>author</td>
 <td>the comment author's name.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>email</td>
 <td>the comment author's email.</td>
 </tr>
 <tr>
 <td></td>
 <td>Date</td>
-<td></td>
+<td>date</td>
 <td>the comment date.</td>
 </tr>
 <tr>
 <td></td>
 <td>AWA.Comments.Models.Status_Type</td>
-<td></td>
+<td>status</td>
 <td>the comment status.</td>
 </tr>
 </table>
@@ -311,31 +317,31 @@ the permission to edit the comment is different from other permissions.
 <tr>
 <td></td>
 <td>Identifier</td>
-<td></td>
+<td>id</td>
 <td>the blog identifier.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>title</td>
 <td>the blog title.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>uid</td>
 <td>the blog uuid.</td>
 </tr>
 <tr>
 <td></td>
 <td>Date</td>
-<td></td>
+<td>create_date</td>
 <td>the blog creation date.</td>
 </tr>
 <tr>
 <td></td>
 <td>Integer</td>
-<td></td>
+<td>post_count</td>
 <td>the number of posts published.</td>
 </tr>
 </table>

@@ -126,7 +126,7 @@ reached, the pending counter increments are flushed and the table is cleared.
 
 
 ## Model
-[[|images/awa_counters_model.png]]]
+![](images/awa_counters_model.png)
 
 
 ----

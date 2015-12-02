@@ -123,91 +123,91 @@ or when an ACL link exist betwen the user and the wiki space</td>
 <tr>
 <td></td>
 <td>Identifier</td>
-<td></td>
+<td>id</td>
 <td>the wiki page identifier.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>name</td>
 <td>the wiki page name.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>title</td>
 <td>the wiki page title.</td>
 </tr>
 <tr>
 <td></td>
 <td>Boolean</td>
-<td></td>
+<td>is_public</td>
 <td>whether the wiki is public.</td>
 </tr>
 <tr>
 <td></td>
 <td>Integer</td>
-<td></td>
+<td>version</td>
 <td>the last version.</td>
 </tr>
 <tr>
 <td></td>
 <td>Integer</td>
-<td></td>
+<td>read_count</td>
 <td>the number of times the page was displayed.</td>
 </tr>
 <tr>
 <td></td>
 <td>Date</td>
-<td></td>
+<td>date</td>
 <td>the wiki page creation date.</td>
 </tr>
 <tr>
 <td></td>
 <td>AWA.Wikis.Models.Format_Type</td>
-<td></td>
+<td>format</td>
 <td>the wiki page format.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>content</td>
 <td>the wiki page content.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>save_comment</td>
 <td>the wiki version comment.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>left_side</td>
 <td>the wiki page left side panel.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>right_side</td>
 <td>the wiki page right side panel.</td>
 </tr>
 <tr>
 <td></td>
 <td>AWA.Wikis.Models.Format_Type</td>
-<td></td>
+<td>side_format</td>
 <td>the wiki side format.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>author</td>
 <td>the wiki page author.</td>
 </tr>
 <tr>
 <td></td>
 <td>Identifier</td>
-<td></td>
+<td>acl_id</td>
 <td>the acl Id if there is one.</td>
 </tr>
 </table>
@@ -224,49 +224,49 @@ or when an ACL link exist betwen the user and the wiki space</td>
 <tr>
 <td></td>
 <td>Identifier</td>
-<td></td>
+<td>id</td>
 <td>the wiki page identifier.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>name</td>
 <td>the wiki page name.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>title</td>
 <td>the wiki page title.</td>
 </tr>
 <tr>
 <td></td>
 <td>Boolean</td>
-<td></td>
+<td>is_public</td>
 <td>whether the wiki is public.</td>
 </tr>
 <tr>
 <td></td>
 <td>Integer</td>
-<td></td>
+<td>last_version</td>
 <td>the last version.</td>
 </tr>
 <tr>
 <td></td>
 <td>Integer</td>
-<td></td>
+<td>read_count</td>
 <td>the read count.</td>
 </tr>
 <tr>
 <td></td>
 <td>Date</td>
-<td></td>
+<td>create_date</td>
 <td>the wiki creation date.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>author</td>
 <td>the wiki page author.</td>
 </tr>
 </table>
@@ -283,31 +283,31 @@ or when an ACL link exist betwen the user and the wiki space</td>
 <tr>
 <td></td>
 <td>Identifier</td>
-<td></td>
+<td>id</td>
 <td>the wiki page identifier.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>comment</td>
 <td>the wiki page version comment.</td>
 </tr>
 <tr>
 <td></td>
 <td>Date</td>
-<td></td>
+<td>create_date</td>
 <td>the wiki page creation date.</td>
 </tr>
 <tr>
 <td></td>
 <td>Integer</td>
-<td></td>
+<td>page_version</td>
 <td>the page version.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>author</td>
 <td>the wiki page author.</td>
 </tr>
 </table>
@@ -324,31 +324,31 @@ or when an ACL link exist betwen the user and the wiki space</td>
 <tr>
 <td></td>
 <td>Identifier</td>
-<td></td>
+<td>id</td>
 <td>the wiki space identifier.</td>
 </tr>
 <tr>
 <td></td>
 <td>String</td>
-<td></td>
+<td>name</td>
 <td>the wiki name.</td>
 </tr>
 <tr>
 <td></td>
 <td>Boolean</td>
-<td></td>
+<td>is_public</td>
 <td>whether the wiki is public.</td>
 </tr>
 <tr>
 <td></td>
 <td>Date</td>
-<td></td>
+<td>create_date</td>
 <td>the wiki creation date.</td>
 </tr>
 <tr>
 <td></td>
 <td>Integer</td>
-<td></td>
+<td>page_count</td>
 <td>the number of pages in the wiki.</td>
 </tr>
 </table>
