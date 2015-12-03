@@ -1,2 +1,2 @@
 
-[images/awa-features.png]
+![AWA Features](images/awa-features.png)
