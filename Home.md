@@ -12,8 +12,8 @@ hub.com/stcarrez/ada-ado/wiki) allows to map database objects into Ada records a
 n generator is provided to quickly create a new project, add a new database model or add a presentation 
 page.
 
-| About AWA | Installation | Features | Documentation
-|----------------|--------------|---------
+| About AWA      | Installation | Features | Documentation
+|----------------|--------------|----------|--------------
 |[[About AWA|about]]|[[Installation]]|[[Features]]|[[Documentation]]
 
 
