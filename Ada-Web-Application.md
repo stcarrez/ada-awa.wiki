@@ -5,7 +5,7 @@ Ada Web Application is a framework to build a web application.
   * AWA uses an [Object Relational Mapping](http://en.wikipedia.org/wiki/Object-relational_mapping) that helps in writing Ada applications on top of MySQL or SQLite databases.  The [ADO framework](https://github.com/stcarrez/ada-ado/wiki) allows to map database objects into Ada records and access them easily.
   * To avoid the _blank page syndrome_, the [Dynamo](https://github.com/stcarrez/dynamo/wiki) application generator is provided to quickly create a new project, add a new database model or add a presentation page.
 
-[http://ada-awa.googlecode.com/svn/wiki/awa_architecture_overview.png]
+![Ada Web Application Architecture](images/awa_architecture_overview.png)
 
 The AWA framework runs on top of GNU/Linux, Windows or NetBSD.
 
