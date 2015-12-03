@@ -62,6 +62,37 @@ the local path is obtained by using the `Get_Path` operation:
 Path : constant String := Data.Get_Path;
 ```
 
+## Storage Module
+The <tt>Storage_Module</tt> type represents the storage module.  An instance of the storage
+module must be declared and registered when the application is created and initialized.
+The storage module is associated with the storage service which provides and implements
+the storage management operations.
+## Storage Service
+The <tt>Storage_Service</tt> provides the operations to access and use the persisent storage.
+It controls the permissions that grant access to the service for users.
+
+Other modules can be notified of storage changes by registering a listener
+on the storage module.
+
+## Store Service
+The `AWA.Storages.Stores` package defines the interface that a store must implement to
+be able to save and retrieve a data content.  The store can be a file system, a database
+or a remote store service.
+
+### Database store
+The `AWA.Storages.Stores.Databases` store uses the database to save a data content.
+The data is saved in a specific table in a database blob column.
+The database store uses another store service to temporarily save the data content
+in a local file when the application needs a file access to the data.
+### File System store
+The `AWA.Storages.Stores.Files` store uses the file system to save a data content.
+Files are stored in a directory tree whose path is created from the workspace identifier
+and the storage identifier.  The layout is such that files belonged to a given workspace
+are stored in the same directory sub-tree.
+
+The root directory of the file system store is configured through the
+<b>storage_root</b> and <b>tmp_storage_root</b> configuration properties.
+
 ## Ada Beans
 <table width="100%">
 <tr>
@@ -122,7 +153,96 @@ Path : constant String := Data.Get_Path;
 
 
 ## Model
-![](http://ada-awa.googlecode.com/svn/wiki/awa_storage_model.png)
+![](images/awa_storage_model.png)
+
+<h4>AWA.Storages.Models.Storage_Info</h4><p>The list of documents for a given folder.</p><table width="100%">
+<tr>
+<th width="15%" align="left">Type</th>
+<th width="15%" align="left">Ada</th>
+<th width="20%" align="left">Name</th>
+<th width="50%" align="left">Description</th>
+</tr>
+<tr>
+<td></td>
+<td>Identifier</td>
+<td>id</td>
+<td>the storage identifier.</td>
+</tr>
+<tr>
+<td></td>
+<td>String</td>
+<td>name</td>
+<td>the file name.</td>
+</tr>
+<tr>
+<td></td>
+<td>Date</td>
+<td>create_date</td>
+<td>the file creation date.</td>
+</tr>
+<tr>
+<td></td>
+<td>String</td>
+<td>uri</td>
+<td>the file storage URI.</td>
+</tr>
+<tr>
+<td></td>
+<td>AWA.Storages.Models.Storage_Type</td>
+<td>storage</td>
+<td>the file storage URI.</td>
+</tr>
+<tr>
+<td></td>
+<td>String</td>
+<td>mime_type</td>
+<td>the file mime type.</td>
+</tr>
+<tr>
+<td></td>
+<td>Integer</td>
+<td>file_size</td>
+<td>the file size.</td>
+</tr>
+<tr>
+<td></td>
+<td>String</td>
+<td>user_name</td>
+<td>the user name who uploaded the document.</td>
+</tr>
+</table>
+
+
+
+<h4>AWA.Storages.Models.Folder_Info</h4><p>The list of folders.</p><table width="100%">
+<tr>
+<th width="15%" align="left">Type</th>
+<th width="15%" align="left">Ada</th>
+<th width="20%" align="left">Name</th>
+<th width="50%" align="left">Description</th>
+</tr>
+<tr>
+<td></td>
+<td>Identifier</td>
+<td>id</td>
+<td>the folder identifier.</td>
+</tr>
+<tr>
+<td></td>
+<td>String</td>
+<td>name</td>
+<td>the folder name.</td>
+</tr>
+<tr>
+<td></td>
+<td>Date</td>
+<td>create_date</td>
+<td>the blog creation date.</td>
+</tr>
+</table>
+
+
+
 
 
 ----

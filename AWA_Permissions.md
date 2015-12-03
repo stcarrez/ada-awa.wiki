@@ -15,6 +15,8 @@ This is a static definition of the permission that will be used to ask to verify
 permission.  The permission is given a unique name that will be used in configuration files:
 
 ```
+with Security.Permissions;
+...
 package ACL_Create_Post is new Security.Permissions.Definition ("blog-create-post");
 ```
 
@@ -28,6 +30,8 @@ Several `Check` operation exists.  Some require no argument and some others need
 such as some entity identifier to perform the check.
 
 ```
+with AWA.Permissions;
+...
 AWA.Permissions.Check (Permission => ACL_Create_Post.Permission,
                        Entity     => Blog_Id);
 ```
@@ -58,12 +62,15 @@ Adding a permission means to create an `ACL` database record that links a given 
 entity to the user.  This is done easily with the `Add_Permission` procedure:
 
 ```
+with AWA.Permissions.Services;
+...
 AWA.Permissions.Services.Add_Permission (Session => DB,
                                          User    => User,
                                          Entity  => Blog);
 ```
 
 ## Data Model
+![](images/awa_permissions_model.png)
 
 ## Queries
 

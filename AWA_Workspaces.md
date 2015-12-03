@@ -33,6 +33,7 @@ same database.
 
 
 ## Data Model
+![](images/awa_workspace_model.png)
 
 
 ----

@@ -11,6 +11,8 @@ Modules define the events that they can generate by instantiating the <b>Definit
 package. This is a static definition of the event.  Each event is given a unique name.
 
 ```
+with AWA.Events.Definition;
+...
 package Event_New_User is new AWA.Events.Definition ("new-user");
 ```
 
@@ -20,6 +22,8 @@ action occurred.  The module creates the event instance of type <b>Module_Event<
 populates that event with useful properties for event receivers.
 
 ```
+with AWA.Events;
+...
 Event : AWA.Events.Module_Event;
 Event.Set_Event_Kind (Event_New_User.Kind);
 Event.Set_Parameter ("email", "harry.potter@hogwarts.org");
@@ -68,6 +72,7 @@ When the event is queued, there are two types of event queues:
   * A persistent event queue manages the event in a similar way as the FIFO queue but saves them in the database.  If the application is stopped, events that have not yet been processed will be dispatched when the application is started again.
 
 ## Data Model
+![](images/awa_events_model.png)
 
 
 ----

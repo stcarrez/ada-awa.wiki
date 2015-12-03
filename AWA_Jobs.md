@@ -64,8 +64,42 @@ Resize.Schedule;
 The <b>Jobs.Modules</b> is the entry point for the management of asynchronous jobs.
 It maintains a list of job types that can be executed for the application and it
 manages the job dispatchers.
+## Job Service
+The <b>AWA.Jobs.Services</b> package defines the type abstractions and the core operation
+to define a job operation procedure, create and schedule a job and perform the job work
+when it is scheduled.
+
+
+
+<table width="100%">
+<tr>
+<th width="30%" align="left">Name</th>
+<th width="70%" align="left">Description</th>
+</tr>
+<tr>
+<td>jobHandler</td>
+<td>The jobHandler is the bean that is created to execute a job.</td>
+</tr>
+</table><h3>Configuration</h3><table width="100%">
+<tr>
+<th width="30%" align="left">Name</th>
+<th width="70%" align="left">Description</th>
+</tr>
+<tr>
+<td>jobs_queue</td>
+<td>
+The job queue that execute the jobs
+</td>
+</tr>
+<tr>
+<td></td>
+<td><tt>long-running</tt></td>
+</tr>
+</table>
+
 
 ## Data Model
+![](images/awa_jobs_model.png)
 
 
 ----

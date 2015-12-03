@@ -10,7 +10,7 @@ The *blogs* plugin uses the [[|AWA_Tags]]] and [[|AWA_Comments]]] modules to all
 tags to a post and allow users to comment on the articles.
 
 ## Model
-![](http://ada-awa.googlecode.com/svn/wiki/awa_blogs_model.png)
+![](images/awa_blogs_model.png)
 
 ## Integration
 The <tt>Blog_Module</tt> manages the creation, update, removal of blog posts in an application.

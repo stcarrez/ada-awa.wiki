@@ -7,11 +7,11 @@ of comments or edit and publish a new comment.
 
 ## Model
 The database model is generic and it uses the <tt>Entity_Type</tt> provided by
-[ADO](http://ada-ado.googlecode.com) to associate a comment to entities stored in different
+[ADO](https://github.com/stcarrez/ada-ado) to associate a comment to entities stored in different
 tables.  The <tt>Entity_Type</tt> identifies the database table and the stored identifier
 in <tt>for_entity_id</tt> defines the entity in that table.
 
-![](http://ada-awa.googlecode.com/svn/wiki/awa_comments_model.png)
+![](images/awa_comments_model.png)
 
 ## Integration
 The <tt>Comment_Module</tt> manages the comments associated with entities.  It provides
@@ -64,6 +64,53 @@ A bean can be declared and configured as follows in the XML application configur
 The <tt>entity_type</tt> property defines the name of the database table to which the comments
 are assigned.  The <tt>permission</tt> property defines the permission name that must be used
 to verify that the user has the permission do add or remove the comment.
+
+<h4>AWA.Comments.Models.Comment_Info</h4><p>The comment information.</p><table width="100%">
+<tr>
+<th width="15%" align="left">Type</th>
+<th width="15%" align="left">Ada</th>
+<th width="20%" align="left">Name</th>
+<th width="50%" align="left">Description</th>
+</tr>
+<tr>
+<td></td>
+<td>Identifier</td>
+<td>id</td>
+<td>the comment identifier.</td>
+</tr>
+<tr>
+<td></td>
+<td>String</td>
+<td>author</td>
+<td>the comment author's name.</td>
+</tr>
+<tr>
+<td></td>
+<td>String</td>
+<td>email</td>
+<td>the comment author's email.</td>
+</tr>
+<tr>
+<td></td>
+<td>Date</td>
+<td>date</td>
+<td>the comment date.</td>
+</tr>
+<tr>
+<td></td>
+<td>AWA.Comments.Models.Format_Type</td>
+<td>format</td>
+<td>the comment format type.</td>
+</tr>
+<tr>
+<td></td>
+<td>String</td>
+<td>comment</td>
+<td>the comment text.</td>
+</tr>
+</table>
+
+
 
 
 
