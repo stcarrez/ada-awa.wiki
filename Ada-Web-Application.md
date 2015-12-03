@@ -26,12 +26,14 @@ Version 1.0 released on July 2014 is available http://download.vacs.fr/ada-awa/a
   * [[AWA Events|AWA_Events]]
   * [[AWA Modules|AWA_Modules]]
   * [[AWA Permissions|AWA_Permissions]]
-  * [[AWA Users|AWA_Users_Modules]]
+  * [[AWA Users|AWA_Users]]
   * [[AWA Blog Plugin|AWA_Blogs]]
   * [[AWA Comments|AWA_Comments]]
+  * [[AWA Counters Plugin|AWA_Counters]]
   * [[AWA Mail Plugin|AWA_Mail_Modules]]
   * [[AWA Tags Plugin|AWA_Tags]]
   * [[AWA Votes Plugin|AWA_Votes]]
+  * [[AWA Wikis Plugin|AWA_Wikis]]
   * [Atlas, the Ada Web Application Demonstrator](http://blog.vacs.fr/index.php?post/2012/05/22/Atlas%2C-the-Ada-Web-Application-demonstrator)
   * [Tutorial to use Dynamo to build a database Ada application](http://code.google.com/p/ada-gen/wiki/UsingDynamo)
 
