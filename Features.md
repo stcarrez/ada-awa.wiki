@@ -2,6 +2,8 @@ AWA is a flexible Web application framework intended to help in designing Web ap
 It is composed of several configuration components also called modules or plugins.
 Components are classified in three categories.
 
+![AWA Features](images/awa-features.png)
+
 # System Components
 
 The **System Components** represent the core components onto which all other components are based.
@@ -34,6 +36,3 @@ such as [[AWA_Tags]] or [[AWA_Counters]].
 * The [[AWA_Questions]]
 * The [[AWA_Blogs]]
 * The [[AWA_Wikis]]
-
-
-![AWA Features](images/awa-features.png)
