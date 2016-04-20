@@ -7,9 +7,9 @@ of comments or edit and publish a new comment.
 
 ## Model
 The database model is generic and it uses the <tt>Entity_Type</tt> provided by
-[ADO](https://github.com/stcarrez/ada-ado) to associate a comment to entities stored in different
-tables.  The <tt>Entity_Type</tt> identifies the database table and the stored identifier
-in <tt>for_entity_id</tt> defines the entity in that table.
+[ADO](https://github.com/stcarrez/ada-ado) to associate a comment to entities stored in
+different tables.  The <tt>Entity_Type</tt> identifies the database table and the stored
+identifier in <tt>for_entity_id</tt> defines the entity in that table.
 
 ![](images/awa_comments_model.png)
 
@@ -57,6 +57,11 @@ A bean can be declared and configured as follows in the XML application configur
     <property-name>permission</property-name>
     <property-class>String</property-class>
     <value>blog-comment-post</value>
+  </managed-property>
+  <managed-property>
+    <property-name>sort</property-name>
+    <property-class>String</property-class>
+    <value>oldest</value>
   </managed-property>
 </managed-bean>
 ```

@@ -253,6 +253,22 @@ The URI where the user is redirected after a successful authentication.
 <td></td>
 <td><tt>#{app_google_plus_secret}</tt></td>
 </tr>
+<tr>
+<td>auth-filter.redirect</td>
+<td>URI to redirect to the login page</td>
+</tr>
+<tr>
+<td></td>
+<td><tt>#{contextPath}/auth/login.html</tt></td>
+</tr>
+<tr>
+<td>verify-filter.redirect</td>
+<td>URI to redirect to the login page</td>
+</tr>
+<tr>
+<td></td>
+<td><tt>#{contextPath}/auth/login.html</tt></td>
+</tr>
 </table>
 
 
@@ -512,6 +528,22 @@ The URI where the user is redirected after a successful authentication.
 <tr>
 <td></td>
 <td><tt>#{app_google_plus_secret}</tt></td>
+</tr>
+<tr>
+<td>auth-filter.redirect</td>
+<td>URI to redirect to the login page</td>
+</tr>
+<tr>
+<td></td>
+<td><tt>#{contextPath}/auth/login.html</tt></td>
+</tr>
+<tr>
+<td>verify-filter.redirect</td>
+<td>URI to redirect to the login page</td>
+</tr>
+<tr>
+<td></td>
+<td><tt>#{contextPath}/auth/login.html</tt></td>
 </tr>
 </table>
 

@@ -32,6 +32,14 @@ To use them, one must declare a bean definition in the application XML configura
 <td>The wiki page with all its information to display it.</td>
 </tr>
 <tr>
+<td>wikiImageInfo</td>
+<td>The information about an image used by a wiki page.</td>
+</tr>
+<tr>
+<td>wikiPageInfo</td>
+<td>The wiki page information bean gives the various statistics and information about a wiki page.</td>
+</tr>
+<tr>
 <td>wikiFormatList</td>
 <td>A localized list of wiki page formats to be used for a f:selectItems</td>
 </tr>
@@ -108,6 +116,31 @@ or when an ACL link exist betwen the user and the wiki space</td>
 <td>wiki-page-delete</td>
 <td>awa_wiki_space</td>
 <td></td>
+</tr>
+</table><h3>Configuration</h3><table width="100%">
+<tr>
+<th width="30%" align="left">Name</th>
+<th width="70%" align="left">Description</th>
+</tr>
+<tr>
+<td>wikis.image_prefix</td>
+<td>
+The URL base prefix to be used for Wiki images.
+</td>
+</tr>
+<tr>
+<td></td>
+<td><tt>#{contextPath}/wikis/images/</tt></td>
+</tr>
+<tr>
+<td>wikis.page_prefix</td>
+<td>
+The URL base prefix to be used for Wiki pages.
+</td>
+</tr>
+<tr>
+<td></td>
+<td><tt>#{contextPath}/wikis/view/</tt></td>
 </tr>
 </table>
 

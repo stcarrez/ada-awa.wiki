@@ -17,8 +17,8 @@ Counters are associated with a day so that it becomes possible to gather per-day
 The table is also flushed when a counter is incremented in a different day.
 
 ### Integration
-An instance of the <tt>Counter_Module</tt> must be declared and registered in the AWA application.
-The module instance can be defined as follows:
+An instance of the <tt>Counter_Module</tt> must be declared and registered in the
+AWA application.  The module instance can be defined as follows:
 
 ```
 with AWA.Counters.Modules;

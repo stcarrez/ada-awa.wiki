@@ -38,7 +38,7 @@ on the storage module.
 </tr>
 <tr>
 <td></td>
-<td><tt>convert -verbose -resize 64x64 -background white -gravity center -extent 64x64 -format jpg -quality 75 \#{src} \#{dst}</tt></td>
+<td><tt>convert -verbose -resize \#{width}x\#{height} -background white -gravity center -extent \#{width}x\#{height} -format jpg -quality 75 \#{src} \#{dst}</tt></td>
 </tr>
 </table>
 
