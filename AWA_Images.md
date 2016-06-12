@@ -1,6 +1,8 @@
 # Image module
 
 ## Introduction
+The image plugin is an extension to the storage plugin that identifies images and
+provides thumbnails as well as resizing of the original image.
 
 ## Image Module
 The <tt>Image_Module</tt> type represents the image module.  An instance of the image
@@ -12,12 +14,6 @@ When the image module is initialized, it registers itself as a listener to the s
 module to be notified when a storage file is created, updated or removed.  When a file
 is added, it looks at the file type and extracts the image information if the storage file
 is an image.
-## Storage Service
-The <tt>Storage_Service</tt> provides the operations to access and use the persisent storage.
-It controls the permissions that grant access to the service for users.
-
-Other modules can be notified of storage changes by registering a listener
-on the storage module.
 ## Image Beans
 The <tt>Image_List_Bean</tt> type is used to represent a list of image stored in
 a folder.
@@ -25,38 +21,6 @@ a folder.
 The <tt>Image_Bean</tt> type holds all the data to give information about an image.
 
 ## Ada Beans
-<table width="100%">
-<tr>
-<th width="30%" align="left">Name</th>
-<th width="70%" align="left">Description</th>
-</tr>
-<tr>
-<td>storageFolder</td>
-<td>This bean allows to create a storage folder.</td>
-</tr>
-<tr>
-<td>imageList</td>
-<td>This bean gives the list of images associated with a given folder.</td>
-</tr>
-<tr>
-<td>imageInfo</td>
-<td>This bean gives the information about an image.</td>
-</tr>
-</table><h3>Configuration</h3><table width="100%">
-<tr>
-<th width="30%" align="left">Name</th>
-<th width="70%" align="left">Description</th>
-</tr>
-<tr>
-<td>images.thumbnail_command</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td><tt>convert -verbose -resize \#{width}x\#{height} -background white -gravity center -extent \#{width}x\#{height} -format jpg -quality 75 \#{src} \#{dst}</tt></td>
-</tr>
-</table>
-
 <table width="100%">
 <tr>
 <th width="30%" align="left">Name</th>
