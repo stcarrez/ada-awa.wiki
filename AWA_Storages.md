@@ -152,6 +152,10 @@ The root directory of the file system store is configured through the
 </table>
 
 
+## Storage Servlet
+The <tt>Storage_Servlet</tt> type is the servlet that allows to retrieve the file
+content that was uploaded.
+
 ## Model
 ![](images/awa_storage_model.png)
 
