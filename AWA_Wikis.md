@@ -75,6 +75,10 @@ To use them, one must declare a bean definition in the application XML configura
 <td>wikiTags</td>
 <td>The wiki tag editor bean.</td>
 </tr>
+<tr>
+<td>wikiPageStats</td>
+<td>The counter statistics for a wiki page</td>
+</tr>
 </table><h3>Permissions</h3><table width="100%">
 <tr>
 <th width="20%" align="left">Name</th>

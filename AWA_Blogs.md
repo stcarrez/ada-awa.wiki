@@ -56,6 +56,10 @@ To use them, one must declare a bean definition in the application XML configura
 <td>A localized list of post statuses to be used for a f:selectItems</td>
 </tr>
 <tr>
+<td>postAccessStats</td>
+<td>The counter statistics for a blog post</td>
+</tr>
+<tr>
 <td>adminBlog</td>
 <td>The list of blogs and posts that the current user can access and update.</td>
 </tr>
@@ -96,6 +100,10 @@ The bean to allow the blog administrator to change the publication status of a c
 The bean to allow a user to edit the comment.  This is a specific bean because
 the permission to edit the comment is different from other permissions.
 </td>
+</tr>
+<tr>
+<td>blogStats</td>
+<td>This bean provides statistics about the blog</td>
 </tr>
 </table><h3>Permissions</h3><table width="100%">
 <tr>
@@ -243,6 +251,12 @@ the permission to edit the comment is different from other permissions.
 <td>String</td>
 <td>text</td>
 <td>the post text.</td>
+</tr>
+<tr>
+<td></td>
+<td>Boolean</td>
+<td>allow_comments</td>
+<td>the post allows to add comments.</td>
 </tr>
 <tr>
 <td></td>

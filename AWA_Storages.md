@@ -206,6 +206,12 @@ The root directory of the file system store is configured through the
 </tr>
 <tr>
 <td></td>
+<td>Boolean</td>
+<td>is_public</td>
+<td>whether the document is public or not.</td>
+</tr>
+<tr>
+<td></td>
 <td>String</td>
 <td>user_name</td>
 <td>the user name who uploaded the document.</td>
