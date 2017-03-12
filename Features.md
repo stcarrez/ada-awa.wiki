@@ -11,7 +11,7 @@ These component don't provide any real functionality for a final user but they a
 the Web application to operate.  These components include:
 
 * The [[AWA_Users]]
-* The [[AWA_Mails]]
+* The [[AWA_Mail]]
 * The [[AWA_Jobs]]
 * The [[AWA_Events]]
 * The [[AWA_Workspaces]]
