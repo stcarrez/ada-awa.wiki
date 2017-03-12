@@ -80,6 +80,10 @@ To use them, one must declare a bean definition in the application XML configura
 <td>A list of comments associated with a post.</td>
 </tr>
 <tr>
+<td>postAdminComments</td>
+<td>A list of all comments associated with a post (for admin purposes).</td>
+</tr>
+<tr>
 <td>postNewComment</td>
 <td>
 The bean to allow a user to post a new comment.  This is a specific bean because
@@ -90,6 +94,12 @@ An email will be sent to the post author for approval.
 </tr>
 <tr>
 <td>blogPublishComment</td>
+<td>
+The bean to allow the blog administrator to change the publication status of a comment.
+</td>
+</tr>
+<tr>
+<td>blogDeleteComment</td>
 <td>
 The bean to allow the blog administrator to change the publication status of a comment.
 </td>
@@ -145,6 +155,11 @@ the permission to edit the comment is different from other permissions.
 <td>blog-publish-comment</td>
 <td>awa_blog</td>
 <td>Permission to change the publish status of a comment.</td>
+</tr>
+<tr>
+<td>blog-delete-comment</td>
+<td>awa_blog</td>
+<td>Permission to delete the comment.</td>
 </tr>
 </table>
 
