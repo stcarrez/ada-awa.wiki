@@ -24,7 +24,7 @@ The module instance can be defined as follows:
 
 ```
 type Application is new AWA.Applications.Application with record
-   Tag_Module : aliased AWA.Votes.Modules.Tag_Module;
+   Tag_Module : aliased AWA.Tags.Modules.Tag_Module;
 end record;
 ```
 
