@@ -63,6 +63,11 @@ A bean can be declared and configured as follows in the XML application configur
     <property-class>String</property-class>
     <value>oldest</value>
   </managed-property>
+  <managed-property>
+    <property-name>status</property-name>
+    <property-class>String</property-class>
+    <value>published</value>
+  </managed-property>
 </managed-bean>
 ```
 
@@ -112,6 +117,12 @@ to verify that the user has the permission do add or remove the comment.
 <td>String</td>
 <td>comment</td>
 <td>the comment text.</td>
+</tr>
+<tr>
+<td></td>
+<td>AWA.Comments.Models.Status_Type</td>
+<td>status</td>
+<td>the comment status.</td>
 </tr>
 </table>
 
