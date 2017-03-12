@@ -9,7 +9,7 @@
   * [[AWA Blog Plugin|AWA_Blogs]]
   * [[AWA Comments|AWA_Comments]]
   * [[AWA Counters Plugin|AWA_Counters]]
-  * [[AWA Mail Plugin|AWA_Mail_Modules]]
+  * [[AWA Mail Plugin|AWA_Mail]]
   * [[AWA Tags Plugin|AWA_Tags]]
   * [[AWA Votes Plugin|AWA_Votes]]
   * [[AWA Wikis Plugin|AWA_Wikis]]
