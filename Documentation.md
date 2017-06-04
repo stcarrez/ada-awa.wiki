@@ -9,11 +9,11 @@
   * [[AWA Blog Plugin|AWA_Blogs]]
   * [[AWA Comments|AWA_Comments]]
   * [[AWA Counters Plugin|AWA_Counters]]
-  * [[AWA Mail Plugin|AWA_Mail_Modules]]
+  * [[AWA Mail Plugin|AWA_Mail]]
   * [[AWA Tags Plugin|AWA_Tags]]
   * [[AWA Votes Plugin|AWA_Votes]]
   * [[AWA Wikis Plugin|AWA_Wikis]]
-  * [Atlas, the Ada Web Application Demonstrator](http://blog.vacs.fr/index.php?post/2012/05/22/Atlas%2C-the-Ada-Web-Application-demonstrator)
+  * [Atlas, the Ada Web Application Demonstrator](https://blog.vacs.fr/index.php?post/2012/05/22/Atlas-the-Ada-Web-Application-demonstrator)
   * [Tutorial to use Dynamo to build a database Ada application](http://code.google.com/p/ada-gen/wiki/UsingDynamo)
 
 ## Demo
