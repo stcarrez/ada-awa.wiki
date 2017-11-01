@@ -23,4 +23,12 @@ different libraries by using:
     make install
 ```
 
+## Required Packages
+
+AWA uses a number of other programs that you should install:
+* unzip
+* [ImageMagick](https://www.imagemagick.org/script/index.php)
+* [SQLite](https://www.sqlite.org/)
+
+
 
