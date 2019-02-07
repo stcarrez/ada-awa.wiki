@@ -1,7 +1,7 @@
 # Users module
 
-## Introduction
-The <b>Users.Module</b> manages the creation, update, removal and authentication of users
+# Users Module
+The `Users.Module` manages the creation, update, removal and authentication of users
 in an application.  The module provides the foundations for user management in
 a web application.
 
@@ -12,265 +12,9 @@ the registration process.  The user will authenticate using a password.
 A user can also use an OpenID account and be automatically registered.
 
 A user can have one or several permissions that allow to protect the application data.
-User permissions are managed by the <b>Permissions.Module</b>.
+User permissions are managed by the `Permissions.Module`.
 
 ## Introduction
-
-## Configuration
-The *users* module uses a set of configuration properties to configure the OpenID
-integration.
-
-<table width="100%">
-<tr>
-<th width="30%" align="left">Name</th>
-<th width="70%" align="left">Description</th>
-</tr>
-<tr>
-<td>login</td>
-<td>This bean is used by the login form</td>
-</tr>
-<tr>
-<td>register</td>
-<td>This bean is used by the registration form</td>
-</tr>
-<tr>
-<td>resetPassword</td>
-<td>This bean is used by the reset password form</td>
-</tr>
-<tr>
-<td>lostPassword</td>
-<td>This bean is used by the lost password form</td>
-</tr>
-<tr>
-<td>logout</td>
-<td>This bean is used by the logout process</td>
-</tr>
-<tr>
-<td>user</td>
-<td>This bean allows to provide information about the current logged user.</td>
-</tr>
-</table><h3>Configuration</h3><table width="100%">
-<tr>
-<th width="30%" align="left">Name</th>
-<th width="70%" align="left">Description</th>
-</tr>
-<tr>
-<td>openid.realm</td>
-<td>
-The REALM URL used by OpenID providers to verify the validity of the verification callback.
-</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_url_base}#{contextPath}/auth</tt></td>
-</tr>
-<tr>
-<td>openid.callback_url</td>
-<td>
-The verification callback URI used by the OpenID provider to redirect the user
-after authentication.
-</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_url_base}#{contextPath}/auth/verify</tt></td>
-</tr>
-<tr>
-<td>openid.success_url</td>
-<td>
-The URI where the user is redirected after a successful authentication.
-</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{contextPath}/workspaces/main.html</tt></td>
-</tr>
-<tr>
-<td>auth.url.orange</td>
-<td>Orange OpenID access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>http://openid.orange.fr</tt></td>
-</tr>
-<tr>
-<td>auth.provider.orange</td>
-<td>Auth provider to use for Orange</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>openid</tt></td>
-</tr>
-<tr>
-<td>auth.url.yahoo</td>
-<td>Yahoo! OpenID access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>http://open.login.yahooapis.com/openid20/www.yahoo.com/xrds</tt></td>
-</tr>
-<tr>
-<td>auth.provider.yahoo</td>
-<td>Auth provider to use for Yahoo!</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>openid</tt></td>
-</tr>
-<tr>
-<td>auth.url.google</td>
-<td>Google OpenID access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>https://www.google.com/accounts/o8/id</tt></td>
-</tr>
-<tr>
-<td>auth.provider.google</td>
-<td>Auth provider to use for Google</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>openid</tt></td>
-</tr>
-<tr>
-<td>auth.url.facebook</td>
-<td>Facebook OAuth access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>https://www.facebook.com/dialog/oauth</tt></td>
-</tr>
-<tr>
-<td>auth.provider.facebook</td>
-<td>Auth provider to use for Facebook</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>facebook</tt></td>
-</tr>
-<tr>
-<td>facebook.callback_url</td>
-<td>Facebook verify callback</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_oauth_url_base}#{contextPath}/auth/verify</tt></td>
-</tr>
-<tr>
-<td>facebook.request_url</td>
-<td>Facebook request OAuth token access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>https://graph.facebook.com/oauth/access_token</tt></td>
-</tr>
-<tr>
-<td>facebook.scope</td>
-<td>Facebook permission scope</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>read_stream,email</tt></td>
-</tr>
-<tr>
-<td>facebook.client_id</td>
-<td>Facebook API client ID</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_facebook_client_id}</tt></td>
-</tr>
-<tr>
-<td>facebook.secret</td>
-<td>Facebook API secret</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_facebook_secret}</tt></td>
-</tr>
-<tr>
-<td>auth.url.google-plus</td>
-<td>Google+ OAuth access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>https://accounts.google.com/o/oauth2/auth</tt></td>
-</tr>
-<tr>
-<td>auth.provider.google-plus</td>
-<td>Auth provider to use for Google+</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>google-plus</tt></td>
-</tr>
-<tr>
-<td>google-plus.issuer</td>
-<td>Google+ issuer identification</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>accounts.google.com</tt></td>
-</tr>
-<tr>
-<td>google-plus.callback_url</td>
-<td>Google+ verify callback</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_oauth_url_base}#{contextPath}/auth/verify</tt></td>
-</tr>
-<tr>
-<td>google-plus.request_url</td>
-<td>Google+ request OAuth token access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>https://accounts.google.com/o/oauth2/token</tt></td>
-</tr>
-<tr>
-<td>google-plus.scope</td>
-<td>Google+ permission scope</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>openid profile email</tt></td>
-</tr>
-<tr>
-<td>google-plus.client_id</td>
-<td>Google+ API client ID</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_google_plus_client_id}</tt></td>
-</tr>
-<tr>
-<td>google-plus.secret</td>
-<td>Google+ API secret</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_google_plus_secret}</tt></td>
-</tr>
-<tr>
-<td>auth-filter.redirect</td>
-<td>URI to redirect to the login page</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{contextPath}/auth/login.html</tt></td>
-</tr>
-<tr>
-<td>verify-filter.redirect</td>
-<td>URI to redirect to the login page</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{contextPath}/auth/login.html</tt></td>
-</tr>
-</table>
-
 
 ## Introduction
 The *users* module provides a *users* service which controls the user data model.
@@ -296,260 +40,93 @@ This event is posted when a user has successfully reset his password.
 It can be used to send an email.
 
 
-<table width="100%">
-<tr>
-<th width="30%" align="left">Name</th>
-<th width="70%" align="left">Description</th>
-</tr>
-<tr>
-<td>login</td>
-<td>This bean is used by the login form</td>
-</tr>
-<tr>
-<td>register</td>
-<td>This bean is used by the registration form</td>
-</tr>
-<tr>
-<td>resetPassword</td>
-<td>This bean is used by the reset password form</td>
-</tr>
-<tr>
-<td>lostPassword</td>
-<td>This bean is used by the lost password form</td>
-</tr>
-<tr>
-<td>logout</td>
-<td>This bean is used by the logout process</td>
-</tr>
-<tr>
-<td>user</td>
-<td>This bean allows to provide information about the current logged user.</td>
-</tr>
-</table><h3>Configuration</h3><table width="100%">
-<tr>
-<th width="30%" align="left">Name</th>
-<th width="70%" align="left">Description</th>
-</tr>
-<tr>
-<td>openid.realm</td>
-<td>
-The REALM URL used by OpenID providers to verify the validity of the verification callback.
-</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_url_base}#{contextPath}/auth</tt></td>
-</tr>
-<tr>
-<td>openid.callback_url</td>
-<td>
-The verification callback URI used by the OpenID provider to redirect the user
-after authentication.
-</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_url_base}#{contextPath}/auth/verify</tt></td>
-</tr>
-<tr>
-<td>openid.success_url</td>
-<td>
-The URI where the user is redirected after a successful authentication.
-</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{contextPath}/workspaces/main.html</tt></td>
-</tr>
-<tr>
-<td>auth.url.orange</td>
-<td>Orange OpenID access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>http://openid.orange.fr</tt></td>
-</tr>
-<tr>
-<td>auth.provider.orange</td>
-<td>Auth provider to use for Orange</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>openid</tt></td>
-</tr>
-<tr>
-<td>auth.url.yahoo</td>
-<td>Yahoo! OpenID access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>http://open.login.yahooapis.com/openid20/www.yahoo.com/xrds</tt></td>
-</tr>
-<tr>
-<td>auth.provider.yahoo</td>
-<td>Auth provider to use for Yahoo!</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>openid</tt></td>
-</tr>
-<tr>
-<td>auth.url.google</td>
-<td>Google OpenID access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>https://www.google.com/accounts/o8/id</tt></td>
-</tr>
-<tr>
-<td>auth.provider.google</td>
-<td>Auth provider to use for Google</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>openid</tt></td>
-</tr>
-<tr>
-<td>auth.url.facebook</td>
-<td>Facebook OAuth access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>https://www.facebook.com/dialog/oauth</tt></td>
-</tr>
-<tr>
-<td>auth.provider.facebook</td>
-<td>Auth provider to use for Facebook</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>facebook</tt></td>
-</tr>
-<tr>
-<td>facebook.callback_url</td>
-<td>Facebook verify callback</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_oauth_url_base}#{contextPath}/auth/verify</tt></td>
-</tr>
-<tr>
-<td>facebook.request_url</td>
-<td>Facebook request OAuth token access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>https://graph.facebook.com/oauth/access_token</tt></td>
-</tr>
-<tr>
-<td>facebook.scope</td>
-<td>Facebook permission scope</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>read_stream,email</tt></td>
-</tr>
-<tr>
-<td>facebook.client_id</td>
-<td>Facebook API client ID</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_facebook_client_id}</tt></td>
-</tr>
-<tr>
-<td>facebook.secret</td>
-<td>Facebook API secret</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_facebook_secret}</tt></td>
-</tr>
-<tr>
-<td>auth.url.google-plus</td>
-<td>Google+ OAuth access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>https://accounts.google.com/o/oauth2/auth</tt></td>
-</tr>
-<tr>
-<td>auth.provider.google-plus</td>
-<td>Auth provider to use for Google+</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>google-plus</tt></td>
-</tr>
-<tr>
-<td>google-plus.issuer</td>
-<td>Google+ issuer identification</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>accounts.google.com</tt></td>
-</tr>
-<tr>
-<td>google-plus.callback_url</td>
-<td>Google+ verify callback</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_oauth_url_base}#{contextPath}/auth/verify</tt></td>
-</tr>
-<tr>
-<td>google-plus.request_url</td>
-<td>Google+ request OAuth token access point</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>https://accounts.google.com/o/oauth2/token</tt></td>
-</tr>
-<tr>
-<td>google-plus.scope</td>
-<td>Google+ permission scope</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>openid profile email</tt></td>
-</tr>
-<tr>
-<td>google-plus.client_id</td>
-<td>Google+ API client ID</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_google_plus_client_id}</tt></td>
-</tr>
-<tr>
-<td>google-plus.secret</td>
-<td>Google+ API secret</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{app_google_plus_secret}</tt></td>
-</tr>
-<tr>
-<td>auth-filter.redirect</td>
-<td>URI to redirect to the login page</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{contextPath}/auth/login.html</tt></td>
-</tr>
-<tr>
-<td>verify-filter.redirect</td>
-<td>URI to redirect to the login page</td>
-</tr>
-<tr>
-<td></td>
-<td><tt>#{contextPath}/auth/login.html</tt></td>
-</tr>
-</table>
+
+## Configuration
+The *users* module uses a set of configuration properties to configure the OpenID
+integration.
 
 
-## Model
-![](images/awa_user_model.png)
+
+| Name           | Description                                                               |
+| Name           | Description                                                               |
+|:---------------|:--------------------------------------------------------------------------|
+|:---------------|:--------------------------------------------------------------------------|
+|login|This bean is used by the login form|
+|login|This bean is used by the login form|
+|register|This bean is used by the registration form|
+|register|This bean is used by the registration form|
+|resetPassword|This bean is used by the reset password form|
+|resetPassword|This bean is used by the reset password form|
+|lostPassword|This bean is used by the lost password form|
+|lostPassword|This bean is used by the lost password form|
+|logout|This bean is used by the logout process|
+|logout|This bean is used by the logout process|
+|user|This bean allows to provide information about the current logged user.|
+|user|This bean allows to provide information about the current logged user.|
+
+
+### Configuration
+| Name                      | Description                                                    |
+|:--------------------------|:---------------------------------------------------------------|
+|openid.realm|The REALM URL used by OpenID providers to verify the validity of the verification callback.|
+| |#{app_url_base}/auth|
+|openid.callback_url|The verification callback URI used by the OpenID provider to redirect the user after authentication.|
+| |#{app_url_base}/auth/verify|
+|openid.success_url|The URI where the user is redirected after a successful authentication.|
+| |#{contextPath}/workspaces/main.html|
+|auth.url.orange|Orange OpenID access point|
+| |https://openid.orange.fr|
+|auth.provider.orange|Auth provider to use for Orange|
+| |openid|
+|auth.url.yahoo|Yahoo! OpenID access point|
+| |https://open.login.yahooapis.com/openid20/www.yahoo.com/xrds|
+|auth.provider.yahoo|Auth provider to use for Yahoo!|
+| |openid|
+|auth.url.google|Google OpenID access point|
+| |https://www.google.com/accounts/o8/id|
+|auth.provider.google|Auth provider to use for Google|
+| |openid|
+|auth.url.facebook|Facebook OAuth access point|
+| |https://www.facebook.com/dialog/oauth|
+|auth.provider.facebook|Auth provider to use for Facebook|
+| |facebook|
+|facebook.callback_url|Facebook verify callback|
+| |#{app_oauth_url_base}#{contextPath}/auth/verify|
+|facebook.request_url|Facebook request OAuth token access point|
+| |https://graph.facebook.com/oauth/access_token|
+|facebook.scope|Facebook permission scope|
+| |public_profile,email|
+|facebook.client_id|Facebook API client ID|
+| |#{app_facebook_client_id}|
+|facebook.secret|Facebook API secret|
+| |#{app_facebook_secret}|
+|auth.url.google-plus|Google+ OAuth access point|
+| |https://accounts.google.com/o/oauth2/auth|
+|auth.provider.google-plus|Auth provider to use for Google+|
+| |google-plus|
+|google-plus.issuer|Google+ issuer identification|
+| |accounts.google.com|
+|google-plus.callback_url|Google+ verify callback|
+| |#{app_oauth_url_base}#{contextPath}/auth/verify|
+|google-plus.request_url|Google+ request OAuth token access point|
+| |https://accounts.google.com/o/oauth2/token|
+|google-plus.scope|Google+ permission scope|
+| |openid profile email|
+|google-plus.client_id|Google+ API client ID|
+| |#{app_google_plus_client_id}|
+|google-plus.secret|Google+ API secret|
+| |#{app_google_plus_secret}|
+|auth-filter.redirect|URI to redirect to the login page|
+| |#{contextPath}/auth/login.html|
+|verify-filter.redirect|URI to redirect to the login page|
+| |#{contextPath}/auth/login.html|
+
+
+
+
+
+## Data model
+![](images/awa_users_model.png)
 
 
 ----

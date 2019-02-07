@@ -1,7 +1,7 @@
 # Storage module
 
-## Introduction
-The <b>Storages</b> module provides a set of storage services allowing an application
+# Storages Module
+The `Storages` module provides a set of storage services allowing an application
 to store data files, documents, images in a persistent area.  The persistent store can
 be on a file system, in the database or provided by a remote service such as
 Amazon Simple Storage Service.
@@ -12,7 +12,7 @@ can be physically stored in a file system (`FILE` mode), in the database (`DATAB
 mode) or on a remote server (`URL` mode).  To put a file in the storage space, first create
 the storage object instance:
 
-```
+```Ada
 Data : AWA.Storages.Models.Storage_Ref;
 ```
 
@@ -22,7 +22,7 @@ To save a file in the store, we can use the `Save` operation of the storage serv
 It will read the file and put in in the corresponding persistent store (the database
 in this example).
 
-```
+```Ada
 Service.Save (Into => Data, Path => Path_To_The_File,
               Storage => AWA.Storages.Models.DATABASE);
 ```
@@ -38,10 +38,10 @@ to optimize the retrieval and
 
   * The data can be returned as a stream. When the application has to read the data, opening a read stream connection is the most efficient mechanism.
 
-### Local file
+## Local file
 To access the data by using a local file, we must define a local storage reference:
 
-```
+```Ada
 Data : AWA.Storages.Models.Store_Local_Ref;
 ```
 
@@ -51,22 +51,39 @@ can be shared by several tasks or processes.  A file that is in `WRITE` mode wil
 a specific copy for the caller.  An optional expiration parameter indicate when the
 local file representation can expire.
 
-```
+```Ada
 Service.Load (From => Id, Into => Data, Mode => READ, Expire => ONE_DAY);
 ```
 
 Once the load operation succeeded, the data is stored on the file system and
 the local path is obtained by using the `Get_Path` operation:
 
-```
+```Ada
 Path : constant String := Data.Get_Path;
 ```
 
 ## Storage Module
-The <tt>Storage_Module</tt> type represents the storage module.  An instance of the storage
+The `Storage_Module` type represents the storage module.  An instance of the storage
 module must be declared and registered when the application is created and initialized.
 The storage module is associated with the storage service which provides and implements
 the storage management operations.
+
+| Name           | Entity type  | Description                                                |
+|:---------------|:-------------|:-----------------------------------------------------------|
+|folder-create|awa_workspace||
+|storage-create|awa_workspace||
+|storage-delete|awa_workspace||
+
+
+| Name                      | Description                                                    |
+|:--------------------------|:---------------------------------------------------------------|
+|storages.storage_root|The path of the directory that contains storage files stored on the local filesystem.|
+| |storage|
+|storages.tmp_storage_root|The path of the directory that contains temporary storage files on the local filesystem.|
+| |tmp|
+
+
+
 ## Storage Service
 The <tt>Storage_Service</tt> provides the operations to access and use the persisent storage.
 It controls the permissions that grant access to the service for users.
@@ -84,6 +101,7 @@ The `AWA.Storages.Stores.Databases` store uses the database to save a data conte
 The data is saved in a specific table in a database blob column.
 The database store uses another store service to temporarily save the data content
 in a local file when the application needs a file access to the data.
+
 ### File System store
 The `AWA.Storages.Stores.Files` store uses the file system to save a data content.
 Files are stored in a directory tree whose path is created from the workspace identifier
@@ -93,166 +111,77 @@ are stored in the same directory sub-tree.
 The root directory of the file system store is configured through the
 <b>storage_root</b> and <b>tmp_storage_root</b> configuration properties.
 
+
+
+
 ## Ada Beans
-<table width="100%">
-<tr>
-<th width="30%" align="left">Name</th>
-<th width="70%" align="left">Description</th>
-</tr>
-<tr>
-<td>storageFolder</td>
-<td>This bean allows to create a storage folder.</td>
-</tr>
-<tr>
-<td>uploadFile</td>
-<td>This bean allows to upload a new file in the storage space.</td>
-</tr>
-<tr>
-<td>folderList</td>
-<td>This bean gives the list of storage folders in the workspace.</td>
-</tr>
-<tr>
-<td>storageList</td>
-<td>This bean gives the list of storage files associated with a given folder.</td>
-</tr>
-</table><h3>Permissions</h3><table width="100%">
-<tr>
-<th width="20%" align="left">Name</th>
-<th width="10%" align="left">Name</th>
-<th width="70%" align="left">Description</th>
-</tr>
-<tr>
-<td>folder-create</td>
-<td>awa_workspace</td>
-<td></td>
-</tr>
-<tr>
-<td>storage-create</td>
-<td>awa_workspace</td>
-<td></td>
-</tr>
-<tr>
-<td>storage-delete</td>
-<td>awa_workspace</td>
-<td></td>
-</tr>
-</table><h3>Configuration</h3><table width="100%">
-<tr>
-<th width="30%" align="left">Name</th>
-<th width="70%" align="left">Description</th>
-</tr>
-<tr>
-<td>storages.rootdir</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td><tt>storage-root</tt></td>
-</tr>
-</table>
+
+
+
+#### AWA.Storages.Models.Storage_Info
+
+The list of documents for a given folder.
+
+| Type     | Ada      | Name       | Description                                             |
+|:---------|:---------|:-----------|:--------------------------------------------------------|
+||Identifier|id|the storage identifier.|
+||String|name|the file name.|
+||Date|create_date|the file creation date.|
+||String|uri|the file storage URI.|
+||AWA.Storages.Models.Storage_Type|storage|the file storage URI.|
+||String|mime_type|the file mime type.|
+||Integer|file_size|the file size.|
+||Boolean|is_public|whether the document is public or not.|
+||String|user_name|the user name who uploaded the document.|
+||Integer|thumb_width|the image thumbnail width (or 0).|
+||Integer|thumb_height|the image thumbnail height (or 0).|
+||Identifier|thumbnail_id|the image thumbnail identifier.|
+
+
+
+
+
+#### AWA.Storages.Models.Folder_Info
+
+The list of folders.
+
+| Type     | Ada      | Name       | Description                                             |
+|:---------|:---------|:-----------|:--------------------------------------------------------|
+||Identifier|id|the folder identifier.|
+||String|name|the folder name.|
+||Date|create_date|the blog creation date.|
+
+
+
 
 
 ## Storage Servlet
 The <tt>Storage_Servlet</tt> type is the servlet that allows to retrieve the file
 content that was uploaded.
 
-## Model
-![](images/awa_storage_model.png)
 
-<h4>AWA.Storages.Models.Storage_Info</h4><p>The list of documents for a given folder.</p><table width="100%">
-<tr>
-<th width="15%" align="left">Type</th>
-<th width="15%" align="left">Ada</th>
-<th width="20%" align="left">Name</th>
-<th width="50%" align="left">Description</th>
-</tr>
-<tr>
-<td></td>
-<td>Identifier</td>
-<td>id</td>
-<td>the storage identifier.</td>
-</tr>
-<tr>
-<td></td>
-<td>String</td>
-<td>name</td>
-<td>the file name.</td>
-</tr>
-<tr>
-<td></td>
-<td>Date</td>
-<td>create_date</td>
-<td>the file creation date.</td>
-</tr>
-<tr>
-<td></td>
-<td>String</td>
-<td>uri</td>
-<td>the file storage URI.</td>
-</tr>
-<tr>
-<td></td>
-<td>AWA.Storages.Models.Storage_Type</td>
-<td>storage</td>
-<td>the file storage URI.</td>
-</tr>
-<tr>
-<td></td>
-<td>String</td>
-<td>mime_type</td>
-<td>the file mime type.</td>
-</tr>
-<tr>
-<td></td>
-<td>Integer</td>
-<td>file_size</td>
-<td>the file size.</td>
-</tr>
-<tr>
-<td></td>
-<td>Boolean</td>
-<td>is_public</td>
-<td>whether the document is public or not.</td>
-</tr>
-<tr>
-<td></td>
-<td>String</td>
-<td>user_name</td>
-<td>the user name who uploaded the document.</td>
-</tr>
-</table>
+## Queries
+| Name              | Description                                                           |
+|:------------------|:----------------------------------------------------------------------|
+|storage-list|Get a list of storage files for a given folder.|
+
+
+| Name              | Description                                                           |
+|:------------------|:----------------------------------------------------------------------|
+|storage-folder-list|Get a list of storage folders that a user can see.|
+
+
+| Name              | Description                                                           |
+|:------------------|:----------------------------------------------------------------------|
+|storage-get-data|Get the data content of the storage object.|
+|storage-get-local|Get the local data storage that can be used to read locally a storage object.|
+|storage-get-storage|Get the local data storage that can be used to read locally a storage object.|
+|storage-delete-local|Delete the local storage data|
 
 
 
-<h4>AWA.Storages.Models.Folder_Info</h4><p>The list of folders.</p><table width="100%">
-<tr>
-<th width="15%" align="left">Type</th>
-<th width="15%" align="left">Ada</th>
-<th width="20%" align="left">Name</th>
-<th width="50%" align="left">Description</th>
-</tr>
-<tr>
-<td></td>
-<td>Identifier</td>
-<td>id</td>
-<td>the folder identifier.</td>
-</tr>
-<tr>
-<td></td>
-<td>String</td>
-<td>name</td>
-<td>the folder name.</td>
-</tr>
-<tr>
-<td></td>
-<td>Date</td>
-<td>create_date</td>
-<td>the blog creation date.</td>
-</tr>
-</table>
-
-
-
+## Data model
+![](images/awa_storages_model.png)
 
 
 ----
